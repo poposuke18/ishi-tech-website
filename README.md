@@ -54,7 +54,7 @@ https://poposuke18.github.io/ishi-tech-website/
 
 ## 連絡先
 
-- メール: support@ishi-tech.com
+- メール: aamujou1@gmail.com
 - GitHub: https://github.com/poposuke18
 - Issues: https://github.com/poposuke18/ishi-tech-website/issues
 

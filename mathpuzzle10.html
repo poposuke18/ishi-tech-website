@@ -1,215 +1,196 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Calculation 10 (MathPuzzle10) - Poposuke</title>
-  <meta name="description" content="Calculation 10 — use four numbers and arithmetic operators to make 10. A brain-training puzzle game for iOS.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <title>Calculation 10 — Make 10 with four numbers</title>
+  <meta name="title-en" content="Calculation 10 — Make 10 with four numbers">
+  <meta name="title-ja" content="Calculation 10 — 4つの数字で10を作る">
+  <meta name="description" content="Calculation 10 is a time-attack puzzle for iPhone and iPad: use all four numbers to make 10. Combos, levels, hints and a world ranking.">
+  <meta name="theme-color" content="#0c0722">
+  <link rel="icon" href="images/calc10%20icon.png">
+  <link rel="stylesheet" href="games.css">
+  <script src="games.js" defer></script>
 </head>
 <body>
 
-<!-- Navigation -->
-<nav class="nav" id="nav">
-  <div class="container nav__inner">
-    <a href="index.html" class="nav__logo">Poposuke</a>
-    <div class="nav__links">
-      <a href="index.html#products" class="nav__link">Products</a>
-      <a href="index.html#apps" class="nav__link">Apps</a>
-      <a href="index.html#demos" class="nav__link">Demos</a>
-      <a href="index.html#contact" class="nav__link">Contact</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="bar__back" href="index.html#apps"><span lang="en">← All apps</span><span lang="ja">← アプリ一覧</span></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="en" aria-pressed="true">EN</button>
+      <button type="button" data-set="ja" aria-pressed="false">日本語</button>
     </div>
-    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
   </div>
-</nav>
+</header>
 
-<div class="nav__mobile" id="mobileMenu">
-  <a href="index.html#products" class="nav__link">Products</a>
-  <a href="index.html#apps" class="nav__link">Apps</a>
-  <a href="index.html#demos" class="nav__link">Demos</a>
-  <a href="index.html#contact" class="nav__link">Contact</a>
-</div>
+<main>
 
-<main class="subpage">
-  <div class="container">
-
-    <!-- App Header -->
-    <div class="subpage__header fade-in">
-      <img src="images/calc10 icon.png" alt="Calculation 10 icon" class="subpage__icon">
-      <h1 class="subpage__title">Calculation 10</h1>
-      <p class="subpage__subtitle">v1.2.0 &mdash; Brain Training Puzzle for iOS</p>
-      <div style="margin-top:1.5rem;">
-        <a href="https://apps.apple.com/us/app/calculation-10/id6748354507" target="_blank" rel="noopener" class="btn btn--primary">Download on the App Store</a>
+  <div class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <img class="hero__icon" src="images/calc10%20icon.png" alt="" width="92" height="92">
+        <p class="eyebrow"><span lang="en">Puzzle for iPhone &amp; iPad</span><span lang="ja">iPhone・iPad向けパズル</span></p>
+        <h1 lang="en">Four numbers.<br>Make <em>10</em>.</h1>
+        <h1 lang="ja">4つの数字で、<br><em>10</em>を作れ。</h1>
+        <p class="hero__lead" lang="en">A 90-second time attack. Use every number once, chain correct answers into combos, and skip the puzzles that have no answer before they cost you the clock.</p>
+        <p class="hero__lead" lang="ja">90秒のタイムアタック。4つの数字を1回ずつ使って10を作ります。連続正解でコンボを伸ばし、答えのない問題は見抜いてスキップ。</p>
+        <div class="hero__actions">
+          <a class="cta" href="https://apps.apple.com/app/id6748354507" target="_blank" rel="noopener">
+            <span lang="en">Get it on the App Store</span><span lang="ja">App Storeで入手</span>
+          </a>
+          <span class="hero__meta"><span lang="en">Free · iOS 16.6 or later</span><span lang="ja">無料・iOS 16.6以降</span></span>
+        </div>
+      </div>
+      <div class="phones">
+        <div class="phone"><img src="images/calc10-1title.jpg" alt="Title screen" width="598" height="1300"></div>
+        <div class="phone"><img src="images/calc10-2game.jpg" alt="A puzzle in progress with a combo running" width="598" height="1300"></div>
+        <div class="phone"><img src="images/calc10-3result.jpg" alt="Result screen with the final score" width="598" height="1300" loading="lazy"></div>
       </div>
     </div>
+  </div>
 
-    <!-- Overview -->
-    <div class="content-card fade-in">
-      <h2>Overview</h2>
-      <p>Calculation 10 (MathPuzzle10) is a brain-training puzzle where you use four numbers and arithmetic operators (+, -, &times;, &divide;) to make 10. Simple rules, but it takes creative thinking and mathematical intuition to find every solution.</p>
-    </div>
-
-    <!-- How to Play -->
-    <div class="content-card fade-in">
-      <h2>How to Play</h2>
-      <ol>
-        <li>Look at the four numbers on screen</li>
-        <li>Build an equation using operators (+, -, &times;, &divide;) and parentheses</li>
-        <li>Make the result equal to 10</li>
-        <li>Correct answer: +1 point, +10 seconds bonus</li>
-        <li>Skip a problem: -5 seconds penalty</li>
-        <li>Timer starts at 90 seconds &mdash; game over when it hits 0</li>
+  <section>
+    <div class="wrap">
+      <p class="label"><span lang="en">How to play</span><span lang="ja">遊び方</span></p>
+      <h2 lang="en">One rule, a lot of ways to get there</h2>
+      <h2 lang="ja">ルールは1つ。答えは何通りも。</h2>
+      <ol class="steps">
+        <li lang="en"><strong>Read the four numbers</strong><span>Every one of them has to be used exactly once.</span></li>
+        <li lang="en"><strong>Build the expression</strong><span>Tap numbers, + − × ÷ and parentheses. Undo takes back one step.</span></li>
+        <li lang="en"><strong>Hit CALC</strong><span>If it equals 10 you score, gain time and keep your combo alive.</span></li>
+        <li lang="ja"><strong>4つの数字を見る</strong><span>すべての数字を、1回ずつ必ず使います。</span></li>
+        <li lang="ja"><strong>式を組み立てる</strong><span>数字、＋ − × ÷、括弧をタップ。UNDOで1手戻せます。</span></li>
+        <li lang="ja"><strong>CALCを押す</strong><span>10になれば得点と時間を獲得。コンボも続きます。</span></li>
       </ol>
-    </div>
 
-    <!-- Rules -->
-    <div class="content-card fade-in">
-      <h2>Game Rules</h2>
-      <ul class="feature-check">
-        <li><strong>Time limit:</strong> starts at 90 seconds</li>
-        <li><strong>Scoring:</strong> +1 point and +10 seconds for each correct answer</li>
-        <li><strong>Skip:</strong> -5 seconds penalty to move to the next problem</li>
-        <li><strong>Operators:</strong> +, -, &times;, &divide;, and parentheses are allowed</li>
-        <li><strong>Rule:</strong> each number must be used exactly once</li>
-        <li><strong>Decimals:</strong> intermediate decimals are fine as long as the final result is 10</li>
-      </ul>
-    </div>
-
-    <!-- Examples -->
-    <div class="content-card fade-in">
-      <h2>Examples</h2>
-      <p><strong>Numbers: 2, 3, 4, 1</strong></p>
-      <p>Solution: 2 + 3 + 4 + 1 = 10</p>
-      <p><strong>Numbers: 1, 2, 3, 6</strong></p>
-      <p>Solution: 1 &times; 2 + (3 - 1) &times; 6 &divide; ... &mdash; multiple valid solutions exist!</p>
-    </div>
-
-    <!-- Features -->
-    <div class="content-card fade-in">
-      <h2>Features</h2>
-      <ul class="feature-check">
-        <li>Infinite problems &mdash; procedurally generated so you never run out</li>
-        <li>Hint system &mdash; get a nudge when you're stuck</li>
-        <li>Multiple solutions &mdash; many problems have more than one valid answer</li>
-        <li>Clean, minimal design &mdash; stay focused on the puzzle</li>
-        <li>Level system &mdash; difficulty scales with your progress</li>
-      </ul>
-    </div>
-
-    <!-- FAQ -->
-    <div class="content-card fade-in">
-      <h2>FAQ</h2>
-      <p><strong>Can I use the same number twice?</strong></p>
-      <p>No. Each number must be used exactly once.</p>
-      <p><strong>What if I can't solve a problem?</strong></p>
-      <p>Tap Skip to move on. It costs 5 seconds.</p>
-      <p><strong>Are decimal answers accepted?</strong></p>
-      <p>Yes, as long as the final result equals 10.</p>
-      <p><strong>What version is this?</strong></p>
-      <p>Current version: v1.2.0 (iOS)</p>
-    </div>
-
-    <!-- Who it's for -->
-    <div class="content-card fade-in">
-      <h2>Who It's For</h2>
-      <ul>
-        <li>Anyone who enjoys brain teasers and mental math</li>
-        <li>Math enthusiasts looking for a daily challenge</li>
-        <li>Commuters wanting to use short breaks productively</li>
-        <li>Families and friends looking for a fun competitive game</li>
-      </ul>
-    </div>
-
-    <!-- Screenshots -->
-    <div class="content-card fade-in">
-      <h2>Screenshots</h2>
-      <div class="screenshots">
-        <div class="screenshot">
-          <img src="images/Simulator Screenshot - iPhone 16 Pro - 2025-07-11 at 06.35.16.png" alt="Gameplay screen">
+      <div class="sample">
+        <div class="sample__row" aria-label="1 + 2 + 3 + 4 = 10">
+          <span class="tile">1</span><span class="tile tile--op">+</span><span class="tile">2</span><span class="tile tile--op">+</span><span class="tile">3</span><span class="tile tile--op">+</span><span class="tile">4</span><span class="tile tile--eq">= 10</span>
         </div>
-        <div class="screenshot">
-          <img src="images/Simulator Screenshot - iPhone 16 Pro - 2025-07-08 at 21.42.36.png" alt="Title screen">
+        <div class="sample__row" aria-label="8 ÷ ( 1 − 1 ÷ 5 ) = 10">
+          <span class="tile">8</span><span class="tile tile--op">÷</span><span class="tile tile--par">(</span><span class="tile">1</span><span class="tile tile--op">−</span><span class="tile">1</span><span class="tile tile--op">÷</span><span class="tile">5</span><span class="tile tile--par">)</span><span class="tile tile--eq">= 10</span>
         </div>
-        <div class="screenshot">
-          <img src="images/Simulator Screenshot - iPhone 16 Pro - 2025-07-08 at 21.40.59.png" alt="Score entry screen">
+        <p class="sample__note" lang="en">Fractions along the way are fine. 1 ÷ 5 stays an exact fifth, so the second line really does come out to 10.</p>
+        <p class="sample__note" lang="ja">途中で分数になっても大丈夫。1 ÷ 5 は正確に5分の1として計算されるので、2行目もきちんと10になります。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <p class="label"><span lang="en">What's in the game</span><span lang="ja">ゲームの特徴</span></p>
+      <h2 lang="en">Fast to learn, hard to put down</h2>
+      <h2 lang="ja">すぐ覚えられて、やめどきがない</h2>
+      <div class="grid">
+        <div class="card" style="--dot: var(--amber)">
+          <h3 lang="en">Combos multiply your score</h3><p lang="en">Each answer in a row adds 10% to the next one, up to double points.</p>
+          <h3 lang="ja">コンボで得点が伸びる</h3><p lang="ja">連続で正解するたびに次の得点が10%増え、最大で2倍になります。</p>
         </div>
-        <div class="screenshot">
-          <img src="images/Simulator Screenshot - iPhone 16 Pro - 2025-07-08 at 21.40.50.png" alt="In-game screen">
+        <div class="card" style="--dot: var(--magenta)">
+          <h3 lang="en">Some puzzles have no answer</h3><p lang="en">Spot them and skip. A correct skip keeps your combo going.</p>
+          <h3 lang="ja">答えのない問題もある</h3><p lang="ja">見抜いてスキップするのも腕のうち。正しいスキップならコンボは切れません。</p>
         </div>
-        <div class="screenshot">
-          <img src="images/Simulator Screenshot - iPhone 16 Pro - 2025-07-08 at 21.40.27.png" alt="Results screen">
+        <div class="card" style="--dot: var(--cyan)">
+          <h3 lang="en">Levels raise the stakes</h3><p lang="en">Every five solved puzzles is a new level: harder numbers, bigger scores, less bonus time.</p>
+          <h3 lang="ja">レベルで手応えが変わる</h3><p lang="ja">5問解くごとにレベルアップ。問題は難しく、得点は高く、もらえる時間は短くなります。</p>
+        </div>
+        <div class="card" style="--dot: var(--green)">
+          <h3 lang="en">Hints when you're stuck</h3><p lang="en">A hint shows the first step of one solution for three seconds off the clock.</p>
+          <h3 lang="ja">詰まったらヒント</h3><p lang="ja">3秒と引き換えに、解き方の最初の1手を表示します。</p>
+        </div>
+        <div class="card" style="--dot: var(--violet)">
+          <h3 lang="en">World ranking</h3><p lang="en">Sign in to Game Center and your best score goes on the global leaderboard.</p>
+          <h3 lang="ja">世界ランキング</h3><p lang="ja">Game Centerにサインインすると、自己ベストが世界ランキングに載ります。</p>
+        </div>
+        <div class="card" style="--dot: var(--amber)">
+          <h3 lang="en">See what you missed</h3><p lang="en">When time runs out, the result screen shows a solution to the puzzle you were on.</p>
+          <h3 lang="ja">解けなかった答えが分かる</h3><p lang="ja">時間切れになると、解きかけだった問題の解答例を結果画面で確認できます。</p>
         </div>
       </div>
     </div>
+  </section>
 
-    <!-- Support -->
-    <div class="support-section fade-in">
-      <h2>Support</h2>
-      <p>Questions or need help? Feel free to reach out.</p>
-      <p><a href="mailto:support@ishi-tech.com">support@ishi-tech.com</a></p>
-      <p><a href="https://github.com/poposuke18/calculation10-support/issues" target="_blank" rel="noopener">Report a bug on GitHub</a></p>
+  <section>
+    <div class="wrap">
+      <p class="label"><span lang="en">The numbers</span><span lang="ja">ルールの詳細</span></p>
+      <h2 lang="en">Rules at a glance</h2>
+      <h2 lang="ja">数字で見るルール</h2>
+      <table class="rules" lang="en">
+        <tr><th>Starting time</th><td><b>90 seconds</b>. The game ends when the clock reaches zero.</td></tr>
+        <tr><th>Correct answer</th><td><b>100, 200 or 300 points</b> by difficulty, times your combo multiplier. Bonus time is <b>+10 s</b> at levels 1–2, <b>+8 s</b> at 3–4, <b>+6 s</b> at 5–6 and <b>+5 s</b> after that.</td></tr>
+        <tr><th>Speed bonus</th><td><b>+50 points</b> for solving within 5 seconds, <b>+20</b> within 10.</td></tr>
+        <tr><th>Skip</th><td><b>−5 seconds</b>. Skipping a solvable puzzle resets your combo and shows one answer.</td></tr>
+        <tr><th>Hint</th><td><b>−3 seconds</b>, once per puzzle.</td></tr>
+        <tr><th>Wrong answer</th><td>No penalty. Fix the expression and try again.</td></tr>
+      </table>
+      <table class="rules" lang="ja">
+        <tr><th>開始時の時間</th><td><b>90秒</b>。0になるとゲーム終了です。</td></tr>
+        <tr><th>正解</th><td>難しさに応じて<b>100・200・300点</b>に、コンボの倍率が掛かります。もらえる時間はレベル1〜2で<b>+10秒</b>、3〜4で<b>+8秒</b>、5〜6で<b>+6秒</b>、それ以降は<b>+5秒</b>。</td></tr>
+        <tr><th>スピードボーナス</th><td>5秒以内の正解で<b>+50点</b>、10秒以内で<b>+20点</b>。</td></tr>
+        <tr><th>スキップ</th><td><b>−5秒</b>。解ける問題をスキップするとコンボが切れ、解答例が表示されます。</td></tr>
+        <tr><th>ヒント</th><td><b>−3秒</b>。1問につき1回まで。</td></tr>
+        <tr><th>不正解</th><td>ペナルティはありません。式を直してもう一度。</td></tr>
+      </table>
     </div>
+  </section>
 
-    <!-- Privacy -->
-    <div class="content-card fade-in" style="background:var(--color-bg-alt);">
-      <h2>Privacy</h2>
-      <p>Calculation 10 does not collect any personal information. All game data (progress, scores, etc.) is stored locally on your device and is never transmitted to external servers.</p>
-      <p><a href="privacy-policy.html">Full Privacy Policy</a></p>
+  <section>
+    <div class="wrap">
+      <p class="label">FAQ</p>
+      <h2 lang="en">Questions people ask</h2>
+      <h2 lang="ja">よくある質問</h2>
+
+      <details lang="en"><summary>Can I use a number twice, or leave one out?</summary><p>No. All four numbers must be used, each exactly once.</p></details>
+      <details lang="en"><summary>How do I know a puzzle has no answer?</summary><p>You don't get told up front. That is part of the game. Skipping a puzzle that truly has no answer shows “NO ANSWER · GOOD SKIP!” and keeps your combo.</p></details>
+      <details lang="en"><summary>Do I need Game Center?</summary><p>No. The game works without it. Game Center is only used for the world ranking, and your local high scores are kept on your device either way.</p></details>
+      <details lang="en"><summary>Does it work on iPad?</summary><p>Yes, iPhone and iPad are both supported.</p></details>
+      <details lang="en"><summary>Why are there ads?</summary><p>The game is free and shows a small banner ad during play. There are no purchases.</p></details>
+
+      <details lang="ja"><summary>同じ数字を2回使ったり、使わずに残したりできますか？</summary><p>できません。4つの数字すべてを、1回ずつ使います。</p></details>
+      <details lang="ja"><summary>答えのない問題はどうやって分かりますか？</summary><p>事前には分かりません。見抜くのもゲームのうちです。本当に答えのない問題をスキップすると「NO ANSWER · GOOD SKIP!」と表示され、コンボは続きます。</p></details>
+      <details lang="ja"><summary>Game Centerは必須ですか？</summary><p>いいえ。サインインしなくても遊べます。Game Centerは世界ランキングにだけ使います。端末内のハイスコアはどちらの場合も保存されます。</p></details>
+      <details lang="ja"><summary>iPadでも遊べますか？</summary><p>はい。iPhoneとiPadの両方に対応しています。</p></details>
+      <details lang="ja"><summary>広告は表示されますか？</summary><p>無料で遊べる代わりに、プレイ中に小さなバナー広告が表示されます。課金はありません。</p></details>
     </div>
+  </section>
 
-  </div>
+  <section id="support">
+    <div class="wrap">
+      <p class="label"><span lang="en">Support &amp; privacy</span><span lang="ja">サポートとプライバシー</span></p>
+      <h2 lang="en">Need a hand?</h2>
+      <h2 lang="ja">お困りのときは</h2>
+      <div class="split">
+        <div class="card">
+          <h3 lang="en">Contact</h3>
+          <p lang="en">Questions and bug reports are welcome at <a href="mailto:aamujou1@gmail.com">aamujou1@gmail.com</a>. Replies can take a few days.</p>
+          <h3 lang="ja">お問い合わせ</h3>
+          <p lang="ja">ご質問や不具合のご報告は <a href="mailto:aamujou1@gmail.com">aamujou1@gmail.com</a> までお送りください。お返事に数日かかることがあります。</p>
+        </div>
+        <div class="card" style="--dot: var(--green)">
+          <h3 lang="en">Privacy</h3>
+          <p lang="en">The game itself collects no personal information, and your scores stay on your device. Ads are served by Google AdMob, and the optional world ranking is run by Apple's Game Center.</p>
+          <p lang="en"><a href="privacy-policy.html">Read the full privacy policy</a></p>
+          <h3 lang="ja">プライバシー</h3>
+          <p lang="ja">ゲーム自体は個人情報を集めず、スコアは端末内に保存されます。広告の配信にはGoogle AdMobを、任意の世界ランキングにはAppleのGame Centerを利用しています。</p>
+          <p lang="ja"><a href="privacy-policy.html">プライバシーポリシーの全文</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
-<!-- Footer -->
-<footer class="footer">
-  <div class="container">
-    <div class="footer__inner">
-      <a href="index.html" class="footer__link">Back to Portfolio</a>
-      <div class="footer__links">
-        <a href="mailto:support@ishi-tech.com" class="footer__link">support@ishi-tech.com</a>
-        <a href="https://github.com/poposuke18" target="_blank" rel="noopener" class="footer__link">GitHub</a>
-      </div>
-    </div>
-    <p class="footer__copy">&copy; 2025 Poposuke. All rights reserved.</p>
+<footer class="foot">
+  <div class="wrap">
+    <span>&copy; 2026 Poposuke</span>
+    <span>
+      <a href="index.html"><span lang="en">Portfolio</span><span lang="ja">ポートフォリオ</span></a> ·
+      <a href="calculation-card-game.html">Calculation Card Game</a> ·
+      <a href="privacy-policy.html"><span lang="en">Privacy</span><span lang="ja">プライバシー</span></a>
+    </span>
   </div>
 </footer>
-
-<script>
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('fade-in--visible');
-      observer.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.1 });
-document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
-
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('nav--scrolled', window.scrollY > 10);
-}, { passive: true });
-
-const hamburger = document.getElementById('hamburger');
-const mobileMenu = document.getElementById('mobileMenu');
-hamburger.addEventListener('click', () => {
-  hamburger.classList.toggle('nav__hamburger--open');
-  mobileMenu.classList.toggle('nav__mobile--open');
-  document.body.style.overflow = mobileMenu.classList.contains('nav__mobile--open') ? 'hidden' : '';
-});
-mobileMenu.querySelectorAll('.nav__link').forEach(link => {
-  link.addEventListener('click', () => {
-    hamburger.classList.remove('nav__hamburger--open');
-    mobileMenu.classList.remove('nav__mobile--open');
-    document.body.style.overflow = '';
-  });
-});
-</script>
 
 </body>
 </html>

@@ -1,177 +1,195 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Calculation Card Game - Poposuke</title>
-  <meta name="description" content="Calculation Card Game — a math puzzle game where you combine number and operator cards to hit the target. Available on the App Store.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <title>Calculation Card Game — Chain the cards, hit the target</title>
+  <meta name="title-en" content="Calculation Card Game — Chain the cards, hit the target">
+  <meta name="title-ja" content="Calculation Card Game — カードをつないで目標の数字を作る">
+  <meta name="description" content="Calculation Card Game is a time-attack math puzzle for iPhone and iPad: chain cards into an expression that equals the target. More cards and more time left mean more points.">
+  <meta name="theme-color" content="#0c0722">
+  <link rel="icon" href="images/calculation-card-game-icon.png">
+  <link rel="stylesheet" href="games.css">
+  <script src="games.js" defer></script>
+  <style>:root { --accent: var(--violet); }</style>
 </head>
 <body>
 
-<!-- Navigation -->
-<nav class="nav" id="nav">
-  <div class="container nav__inner">
-    <a href="index.html" class="nav__logo">Poposuke</a>
-    <div class="nav__links">
-      <a href="index.html#products" class="nav__link">Products</a>
-      <a href="index.html#apps" class="nav__link">Apps</a>
-      <a href="index.html#demos" class="nav__link">Demos</a>
-      <a href="index.html#contact" class="nav__link">Contact</a>
+<header class="bar">
+  <div class="wrap">
+    <a class="bar__back" href="index.html#apps"><span lang="en">← All apps</span><span lang="ja">← アプリ一覧</span></a>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set="en" aria-pressed="true">EN</button>
+      <button type="button" data-set="ja" aria-pressed="false">日本語</button>
     </div>
-    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
   </div>
-</nav>
+</header>
 
-<div class="nav__mobile" id="mobileMenu">
-  <a href="index.html#products" class="nav__link">Products</a>
-  <a href="index.html#apps" class="nav__link">Apps</a>
-  <a href="index.html#demos" class="nav__link">Demos</a>
-  <a href="index.html#contact" class="nav__link">Contact</a>
-</div>
+<main>
 
-<main class="subpage">
-  <div class="container">
-
-    <!-- App Header -->
-    <div class="subpage__header fade-in">
-      <img src="images/calculation-card-game-icon.png" alt="Calculation Card Game icon" class="subpage__icon">
-      <h1 class="subpage__title">Calculation Card Game</h1>
-      <p class="subpage__subtitle">v1.1.1 &mdash; Math Puzzle for iOS</p>
-      <div style="margin-top:1.5rem;">
-        <a href="https://apps.apple.com/us/app/calculation-card-game/id6748469984" target="_blank" rel="noopener" class="btn btn--primary">Download on the App Store</a>
+  <div class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <img class="hero__icon" src="images/calculation-card-game-icon.png" alt="" width="92" height="92">
+        <p class="eyebrow"><span lang="en">Card puzzle for iPhone &amp; iPad</span><span lang="ja">iPhone・iPad向けカードパズル</span></p>
+        <h1 lang="en">Chain the cards.<br>Hit the <em>target</em>.</h1>
+        <h1 lang="ja">カードをつないで、<br><em>目標の数字</em>を作れ。</h1>
+        <p class="hero__lead" lang="en">Sixteen cards, one target number, 55 seconds. Tap cards in order to build an expression. The more cards you use and the more time you have left, the bigger the score.</p>
+        <p class="hero__lead" lang="ja">16枚のカード、目標の数字、制限時間は55秒。カードを順にタップして式を作ります。使った枚数が多いほど、残り時間が多いほど高得点。</p>
+        <div class="hero__actions">
+          <a class="cta" href="https://apps.apple.com/app/id6748469984" target="_blank" rel="noopener">
+            <span lang="en">Get it on the App Store</span><span lang="ja">App Storeで入手</span>
+          </a>
+          <span class="hero__meta"><span lang="en">Free · No ads · iOS 18.5 or later</span><span lang="ja">無料・広告なし・iOS 18.5以降</span></span>
+        </div>
+      </div>
+      <div class="phones">
+        <div class="phone"><img src="images/card-1title.jpg" alt="Title screen" width="598" height="1300"></div>
+        <div class="phone"><img src="images/card-2game.jpg" alt="The 4 by 4 card grid with a target number" width="598" height="1300"></div>
+        <div class="phone"><img src="images/card-3result.jpg" alt="Result screen with the final score" width="598" height="1300" loading="lazy"></div>
       </div>
     </div>
+  </div>
 
-    <!-- Overview -->
-    <div class="content-card fade-in">
-      <h2>Overview</h2>
-      <p>Calculation Card Game is a math puzzle where you combine number and operator cards (+, -, &times;, &divide;) to hit the target number. Simple rules, but you'll need strategic thinking and quick calculation to master it.</p>
-    </div>
-
-    <!-- How to Play -->
-    <div class="content-card fade-in">
-      <h2>How to Play</h2>
-      <ol>
-        <li>Check the target number displayed at the top of the screen</li>
-        <li>Select numbers and operators from the 16 cards to build an equation</li>
-        <li>Tap the calculate button to check your answer</li>
-        <li>Correct answers advance you to the next round &mdash; solve as many as you can before time runs out!</li>
+  <section>
+    <div class="wrap">
+      <p class="label"><span lang="en">How to play</span><span lang="ja">遊び方</span></p>
+      <h2 lang="en">Cards join up into one expression</h2>
+      <h2 lang="ja">選んだ順につながって、1本の式になる</h2>
+      <ol class="steps">
+        <li lang="en"><strong>Check the target</strong><span>It sits at the top of the screen and can always be made with four cards or fewer.</span></li>
+        <li lang="en"><strong>Tap cards in order</strong><span>Some cards carry a number and an operator together, like 5+ or ×3.</span></li>
+        <li lang="en"><strong>Press Calculate</strong><span>Match the target to score and win back two seconds per card used.</span></li>
+        <li lang="ja"><strong>目標の数字を確認</strong><span>画面の上に表示されます。必ず4枚以内で作れる数字が出ます。</span></li>
+        <li lang="ja"><strong>カードを順にタップ</strong><span>「5+」「×3」のように、数字と記号が一緒になったカードもあります。</span></li>
+        <li lang="ja"><strong>「計算」を押す</strong><span>目標と同じなら得点。使ったカード1枚につき2秒が戻ります。</span></li>
       </ol>
-    </div>
 
-    <!-- Features -->
-    <div class="content-card fade-in">
-      <h2>Features</h2>
-      <ul class="feature-check">
-        <li>Progressive difficulty &mdash; target range increases as you solve more problems</li>
-        <li>Shuffle &mdash; stuck? Rearrange the cards and discover new combinations</li>
-        <li>High score tracking &mdash; beat your personal best and watch your skills improve</li>
-        <li>Synthwave visuals &mdash; stylish neon-inspired design</li>
-        <li>Sound effects &amp; BGM &mdash; immersive audio that keeps you in the zone</li>
-      </ul>
+      <div class="sample">
+        <div class="sample__row" aria-label="Cards 3×, 4 and +2 make 14">
+          <span class="tile tile--card">3×</span><span class="tile">4</span><span class="tile tile--card">+2</span><span class="tile tile--eq">= 14</span>
+        </div>
+        <div class="sample__row" aria-label="Cards 1 and 2, then ÷ and 4, make 3">
+          <span class="tile">1</span><span class="tile">2</span><span class="tile tile--op">÷</span><span class="tile">4</span><span class="tile tile--eq">= 3</span>
+        </div>
+        <p class="sample__note" lang="en">Number cards placed side by side join into one number, so 1 and 2 become 12. Multiplication and division are worked out before addition and subtraction.</p>
+        <p class="sample__note" lang="ja">数字カードを続けて置くと桁がつながり、1と2で12になります。掛け算と割り算は、足し算と引き算より先に計算されます。</p>
+      </div>
     </div>
+  </section>
 
-    <!-- Difficulty Progression -->
-    <div class="content-card fade-in">
-      <h2>Difficulty Progression</h2>
-      <ul>
-        <li>Problems 1-5: target range 1 &ndash; 20</li>
-        <li>Problems 6-10: target range 20 &ndash; 60</li>
-        <li>Problems 11-15: target range 60 &ndash; 120</li>
-        <li>Problem 16+: target range 1 &ndash; 200</li>
-      </ul>
-    </div>
-
-    <!-- Screenshots -->
-    <div class="content-card fade-in">
-      <h2>Screenshots</h2>
-      <div class="screenshots">
-        <div class="screenshot">
-          <img src="images/Simulator Screenshot - iPhone 16 Pro Max - 2025-07-11 at 19.25.43.png" alt="Game rules screen">
+  <section>
+    <div class="wrap">
+      <p class="label"><span lang="en">What's in the game</span><span lang="ja">ゲームの特徴</span></p>
+      <h2 lang="en">Greed is rewarded</h2>
+      <h2 lang="ja">欲張るほど、点が伸びる</h2>
+      <div class="grid">
+        <div class="card" style="--dot: var(--cyan)">
+          <h3 lang="en">Longer chains score more</h3><p lang="en">Points are cards used × seconds left. A two-card answer is safe; a six-card answer is a jackpot.</p>
+          <h3 lang="ja">長くつなぐほど高得点</h3><p lang="ja">得点は「使った枚数 × 残り秒数」。2枚で堅く取るか、6枚で大きく狙うか。</p>
         </div>
-        <div class="screenshot">
-          <img src="images/Simulator Screenshot - iPhone 16 Pro Max - 2025-07-11 at 19.25.29.png" alt="Gameplay screen">
+        <div class="card" style="--dot: var(--amber)">
+          <h3 lang="en">Combos up to double points</h3><p lang="en">Each correct answer in a row adds 10% to the next. One wrong answer resets it.</p>
+          <h3 lang="ja">コンボで最大2倍</h3><p lang="ja">連続で正解するたびに次の得点が10%増えます。1回の不正解で元に戻ります。</p>
         </div>
-        <div class="screenshot">
-          <img src="images/Simulator Screenshot - iPhone 16 Pro Max - 2025-07-11 at 19.25.17.png" alt="Main screen">
+        <div class="card" style="--dot: var(--magenta)">
+          <h3 lang="en">Always solvable</h3><p lang="en">Every target is checked against the cards on the table before you see it.</p>
+          <h3 lang="ja">必ず作れる目標だけ</h3><p lang="ja">配られたカードで作れることを確かめてから、目標を出題しています。</p>
         </div>
-        <div class="screenshot">
-          <img src="images/Simulator Screenshot - iPhone 16 Pro Max - 2025-07-11 at 19.25.14.png" alt="Title screen">
+        <div class="card" style="--dot: var(--green)">
+          <h3 lang="en">Hint and shuffle</h3><p lang="en">A hint lights up the first card of a solution. A shuffle deals fresh cards.</p>
+          <h3 lang="ja">ヒントとシャッフル</h3><p lang="ja">ヒントは解き方の1枚目を光らせます。シャッフルはカードを配り直します。</p>
         </div>
-        <div class="screenshot">
-          <img src="images/Simulator Screenshot - iPhone 16 Pro Max - 2025-07-11 at 19.25.04.png" alt="Score screen">
+        <div class="card" style="--dot: var(--violet)">
+          <h3 lang="en">Honest arithmetic</h3><p lang="en">7 ÷ 2 is three and a half, not 3. Division that doesn't come out even won't sneak you a win.</p>
+          <h3 lang="ja">計算は正確に</h3><p lang="ja">7 ÷ 2 は3ではなく3.5。割り切れない割り算で、たまたま正解になることはありません。</p>
+        </div>
+        <div class="card" style="--dot: var(--cyan)">
+          <h3 lang="en">World ranking</h3><p lang="en">Sign in to Game Center and your best score goes on the global leaderboard.</p>
+          <h3 lang="ja">世界ランキング</h3><p lang="ja">Game Centerにサインインすると、自己ベストが世界ランキングに載ります。</p>
         </div>
       </div>
     </div>
+  </section>
 
-    <!-- Support -->
-    <div class="support-section fade-in">
-      <h2>Support</h2>
-      <p>Questions or need help? Feel free to reach out.</p>
-      <p><a href="mailto:support@ishi-tech.com">support@ishi-tech.com</a></p>
+  <section>
+    <div class="wrap">
+      <p class="label"><span lang="en">The numbers</span><span lang="ja">ルールの詳細</span></p>
+      <h2 lang="en">Rules at a glance</h2>
+      <h2 lang="ja">数字で見るルール</h2>
+      <table class="rules" lang="en">
+        <tr><th>Starting time</th><td><b>55 seconds</b>. The game ends when the clock reaches zero.</td></tr>
+        <tr><th>Score</th><td><b>Cards used × seconds left × combo multiplier</b>. The multiplier starts at 1.0 and tops out at 2.0.</td></tr>
+        <tr><th>Time bonus</th><td><b>+2 seconds</b> for every card in a correct answer.</td></tr>
+        <tr><th>Hint</th><td><b>−5 seconds</b>, once per target.</td></tr>
+        <tr><th>Shuffle</th><td><b>3</b> to start, and one comes back every 5 targets solved (3 at most).</td></tr>
+        <tr><th>Target range</th><td><b>1–20</b> for the first five targets, then <b>20–60</b>, then <b>60–120</b>, and <b>1–200</b> from the sixteenth on.</td></tr>
+      </table>
+      <table class="rules" lang="ja">
+        <tr><th>開始時の時間</th><td><b>55秒</b>。0になるとゲーム終了です。</td></tr>
+        <tr><th>得点</th><td><b>使った枚数 × 残り秒数 × コンボ倍率</b>。倍率は1.0から始まり、最大2.0です。</td></tr>
+        <tr><th>時間ボーナス</th><td>正解に使ったカード1枚につき<b>+2秒</b>。</td></tr>
+        <tr><th>ヒント</th><td><b>−5秒</b>。1問につき1回まで。</td></tr>
+        <tr><th>シャッフル</th><td>最初は<b>3回</b>。5問正解するごとに1回戻ります（最大3回）。</td></tr>
+        <tr><th>目標の範囲</th><td>1〜5問目は<b>1〜20</b>、6〜10問目は<b>20〜60</b>、11〜15問目は<b>60〜120</b>、16問目からは<b>1〜200</b>。</td></tr>
+      </table>
     </div>
+  </section>
 
-    <!-- Privacy -->
-    <div class="content-card fade-in" style="background:var(--color-bg-alt);">
-      <h2>Privacy</h2>
-      <p>Calculation Card Game does not collect any personal information. All game data (high scores, etc.) is stored locally on your device and is never transmitted to external servers. Play with confidence.</p>
-      <p><a href="privacy-policy.html">Full Privacy Policy</a></p>
+  <section>
+    <div class="wrap">
+      <p class="label">FAQ</p>
+      <h2 lang="en">Questions people ask</h2>
+      <h2 lang="ja">よくある質問</h2>
+
+      <details lang="en"><summary>Why can't I tap a certain card?</summary><p>An expression can't start with an operator, and two operators can't sit next to each other. Cards that would break that are skipped until the expression allows them.</p></details>
+      <details lang="en"><summary>Are there parentheses?</summary><p>No. The order is fixed: multiplication and division first, then addition and subtraction, each from left to right.</p></details>
+      <details lang="en"><summary>Do I need Game Center?</summary><p>No. The game works without it. Game Center is only used for the world ranking, and your local high scores are kept on your device either way.</p></details>
+      <details lang="en"><summary>Are there ads or purchases?</summary><p>Neither. The game is free.</p></details>
+
+      <details lang="ja"><summary>タップできないカードがあるのはなぜですか？</summary><p>式を記号から始めることはできず、記号を2つ続けることもできません。その並びになるカードは、置けるようになるまで選べません。</p></details>
+      <details lang="ja"><summary>括弧は使えますか？</summary><p>使えません。計算の順番は決まっていて、掛け算と割り算を先に、足し算と引き算をあとに、それぞれ左から計算します。</p></details>
+      <details lang="ja"><summary>Game Centerは必須ですか？</summary><p>いいえ。サインインしなくても遊べます。Game Centerは世界ランキングにだけ使います。端末内のハイスコアはどちらの場合も保存されます。</p></details>
+      <details lang="ja"><summary>広告や課金はありますか？</summary><p>どちらもありません。無料で遊べます。</p></details>
     </div>
+  </section>
 
-  </div>
+  <section id="support">
+    <div class="wrap">
+      <p class="label"><span lang="en">Support &amp; privacy</span><span lang="ja">サポートとプライバシー</span></p>
+      <h2 lang="en">Need a hand?</h2>
+      <h2 lang="ja">お困りのときは</h2>
+      <div class="split">
+        <div class="card">
+          <h3 lang="en">Contact</h3>
+          <p lang="en">Questions and bug reports are welcome at <a href="mailto:aamujou1@gmail.com">aamujou1@gmail.com</a>. Replies can take a few days.</p>
+          <h3 lang="ja">お問い合わせ</h3>
+          <p lang="ja">ご質問や不具合のご報告は <a href="mailto:aamujou1@gmail.com">aamujou1@gmail.com</a> までお送りください。お返事に数日かかることがあります。</p>
+        </div>
+        <div class="card" style="--dot: var(--green)">
+          <h3 lang="en">Privacy</h3>
+          <p lang="en">The game collects no personal information and shows no ads. Your scores stay on your device. The optional world ranking is run by Apple's Game Center.</p>
+          <p lang="en"><a href="privacy-policy.html">Read the full privacy policy</a></p>
+          <h3 lang="ja">プライバシー</h3>
+          <p lang="ja">個人情報は集めず、広告も表示しません。スコアは端末内に保存されます。任意の世界ランキングにはAppleのGame Centerを利用しています。</p>
+          <p lang="ja"><a href="privacy-policy.html">プライバシーポリシーの全文</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
-<!-- Footer -->
-<footer class="footer">
-  <div class="container">
-    <div class="footer__inner">
-      <a href="index.html" class="footer__link">Back to Portfolio</a>
-      <div class="footer__links">
-        <a href="mailto:support@ishi-tech.com" class="footer__link">support@ishi-tech.com</a>
-        <a href="https://github.com/poposuke18" target="_blank" rel="noopener" class="footer__link">GitHub</a>
-      </div>
-    </div>
-    <p class="footer__copy">&copy; 2025 Poposuke. All rights reserved.</p>
+<footer class="foot">
+  <div class="wrap">
+    <span>&copy; 2026 Poposuke</span>
+    <span>
+      <a href="index.html"><span lang="en">Portfolio</span><span lang="ja">ポートフォリオ</span></a> ·
+      <a href="mathpuzzle10.html">Calculation 10</a> ·
+      <a href="privacy-policy.html"><span lang="en">Privacy</span><span lang="ja">プライバシー</span></a>
+    </span>
   </div>
 </footer>
-
-<script>
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('fade-in--visible');
-      observer.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.1 });
-document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
-
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('nav--scrolled', window.scrollY > 10);
-}, { passive: true });
-
-const hamburger = document.getElementById('hamburger');
-const mobileMenu = document.getElementById('mobileMenu');
-hamburger.addEventListener('click', () => {
-  hamburger.classList.toggle('nav__hamburger--open');
-  mobileMenu.classList.toggle('nav__mobile--open');
-  document.body.style.overflow = mobileMenu.classList.contains('nav__mobile--open') ? 'hidden' : '';
-});
-mobileMenu.querySelectorAll('.nav__link').forEach(link => {
-  link.addEventListener('click', () => {
-    hamburger.classList.remove('nav__hamburger--open');
-    mobileMenu.classList.remove('nav__mobile--open');
-    document.body.style.overflow = '';
-  });
-});
-</script>
 
 </body>
 </html>

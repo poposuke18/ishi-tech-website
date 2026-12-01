@@ -3,343 +3,248 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Poposuke - Developer & System Engineer</title>
-  <meta name="description" content="Portfolio of Poposuke — Developer & System Engineer based in Vietnam. Web products, iOS apps, and demo sites.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <title>Poposuke — Developer &amp; System Engineer</title>
+  <meta name="description" content="Portfolio of Poposuke, a developer and system engineer based in Vietnam. Web tools, iOS puzzle games, and demo sites.">
+  <meta name="theme-color" content="#0b0a14">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- Navigation -->
-<nav class="nav" id="nav">
-  <div class="container nav__inner">
-    <a href="#hero" class="nav__logo">Poposuke</a>
-    <div class="nav__links">
-      <a href="#about" class="nav__link">About</a>
-      <a href="#products" class="nav__link">Products</a>
-      <a href="#apps" class="nav__link">Apps</a>
-      <a href="#demos" class="nav__link">Demos</a>
-      <a href="#skills" class="nav__link">Skills</a>
-      <a href="#blog" class="nav__link">Blog</a>
-      <a href="#contact" class="nav__link">Contact</a>
+<header class="top">
+  <div class="wrap">
+    <a href="#top" class="top__name">Poposuke</a>
+    <nav class="top__nav" aria-label="Sections">
+      <a href="#apps">Apps</a>
+      <a href="#products">Products</a>
+      <a href="#demos">Demos</a>
+      <a href="#skills">Skills</a>
+      <a href="#blog">Writing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="intro">
+    <div class="wrap">
+      <p class="mono">Developer &amp; System Engineer · Based in Vietnam</p>
+      <h1>Practical web tools, iOS puzzle games, <span>and sites built to be used.</span></h1>
+      <p class="intro__lead">I build practical web tools, mobile apps, and demo sites, with a focus on solving real problems with clean, efficient solutions.</p>
+      <ul class="facts">
+        <li><b>7+</b><span>Web products</span></li>
+        <li><b>2</b><span>iOS apps on the App Store</span></li>
+        <li><b>5</b><span>Demo sites</span></li>
+      </ul>
     </div>
-    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
+  </section>
 
-<!-- Mobile Menu -->
-<div class="nav__mobile" id="mobileMenu">
-  <a href="#about" class="nav__link">About</a>
-  <a href="#products" class="nav__link">Products</a>
-  <a href="#apps" class="nav__link">Apps</a>
-  <a href="#demos" class="nav__link">Demos</a>
-  <a href="#skills" class="nav__link">Skills</a>
-  <a href="#blog" class="nav__link">Blog</a>
-  <a href="#contact" class="nav__link">Contact</a>
-</div>
-
-<!-- Hero -->
-<section class="hero section" id="hero">
-  <div class="container">
-    <h1 class="hero__name fade-in">Poposuke</h1>
-    <p class="hero__role fade-in">Developer &amp; System Engineer</p>
-    <p class="hero__location fade-in">Based in Vietnam</p>
-  </div>
-</section>
-
-<!-- About -->
-<section class="section section--alt" id="about">
-  <div class="container">
-    <h2 class="section__title fade-in">About</h2>
-    <p class="section__subtitle fade-in">Building practical web tools, mobile apps, and demo sites. Focused on solving real problems with clean, efficient solutions.</p>
-    <div class="stats fade-in">
-      <div class="stat">
-        <div class="stat__number">7+</div>
-        <div class="stat__label">Web Products</div>
+  <section class="block" id="apps">
+    <div class="wrap">
+      <div class="block__head">
+        <p class="mono block__num">01 / iOS apps</p>
+        <h2>Two math puzzles for iPhone and iPad</h2>
+        <p>Time-attack games that train mental arithmetic. Both are free, and both have a world ranking through Game Center.</p>
       </div>
-      <div class="stat">
-        <div class="stat__number">2</div>
-        <div class="stat__label">iOS Apps</div>
-      </div>
-      <div class="stat">
-        <div class="stat__number">5</div>
-        <div class="stat__label">Demo Sites</div>
-      </div>
-    </div>
-  </div>
-</section>
+      <div class="apps">
 
-<!-- Products -->
-<section class="section" id="products">
-  <div class="container">
-    <h2 class="section__title fade-in">Products</h2>
-    <p class="section__subtitle fade-in">Web tools built for everyday use &mdash; free, fast, and privacy-focused.</p>
-    <div class="card-grid fade-in">
-
-      <div class="card">
-        <div class="card__icon">&#128196;</div>
-        <h3 class="card__title">PDF Tools</h3>
-        <p class="card__desc">Free online PDF utilities &mdash; merge, split, compress, and convert PDFs right in the browser. No uploads, no sign-up.</p>
-        <div class="card__tags">
-          <span class="tag">Free</span>
-          <span class="tag">No Sign-up</span>
-          <span class="tag">Privacy-first</span>
-        </div>
-        <a href="https://pdftools-free.com" target="_blank" rel="noopener" class="card__link">Visit pdftools-free.com</a>
-      </div>
-
-      <div class="card">
-        <div class="card__icon">&#128248;</div>
-        <h3 class="card__title">Image Tools</h3>
-        <p class="card__desc">Free online image utilities &mdash; resize, compress, convert, and edit images in the browser. Runs entirely client-side.</p>
-        <div class="card__tags">
-          <span class="tag">Free</span>
-          <span class="tag">Client-side</span>
-          <span class="tag">Fast</span>
-        </div>
-        <a href="https://imagetools-free.com" target="_blank" rel="noopener" class="card__link">Visit imagetools-free.com</a>
-      </div>
-
-      <div class="card">
-        <div class="card__icon">&#128208;</div>
-        <h3 class="card__title">Perspective Correction</h3>
-        <p class="card__desc">A perspective correction tool available on Gumroad. Fix distorted photos of documents, whiteboards, and more.</p>
-        <div class="card__tags">
-          <span class="tag">Gumroad</span>
-          <span class="tag">Image Processing</span>
-        </div>
-        <a href="https://literally.gumroad.com" target="_blank" rel="noopener" class="card__link">View on Gumroad</a>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- Apps -->
-<section class="section section--alt" id="apps">
-  <div class="container">
-    <h2 class="section__title fade-in">iOS Apps</h2>
-    <p class="section__subtitle fade-in">Puzzle games for iOS that train your brain and sharpen your math skills.</p>
-    <div class="card-grid card-grid--2col fade-in">
-
-      <div class="card">
-        <div class="app-card">
-          <img src="images/calculation-card-game-icon.png" alt="Calculation Card Game icon" class="app-card__icon">
-          <div class="app-card__body">
-            <h3 class="card__title">Calculation Card Game</h3>
-            <span class="app-card__version">v1.1.1</span>
-            <p class="card__desc">Combine number and operator cards to hit the target number. A fast-paced math puzzle with synthwave visuals and escalating difficulty.</p>
-            <a href="calculation-card-game.html" class="card__link">Learn more</a>
+        <article class="app">
+          <div class="app__text">
+            <div class="app__row">
+              <img class="app__icon" src="images/calc10%20icon.png" alt="" width="54" height="54">
+              <div>
+                <h3 class="app__name">Calculation 10</h3>
+                <span class="app__ver">v1.3.0 · iOS</span>
+              </div>
+            </div>
+            <p class="app__desc">Use all four numbers to make 10 before the clock runs out. Combos, levels, hints, and the occasional puzzle with no answer at all.</p>
+            <span class="app__more">See the game</span>
           </div>
-        </div>
-      </div>
-
-      <div class="card">
-        <div class="app-card">
-          <img src="images/calc10 icon.png" alt="Calculation 10 icon" class="app-card__icon">
-          <div class="app-card__body">
-            <h3 class="card__title">Calculation 10</h3>
-            <span class="app-card__version">v1.2.0</span>
-            <p class="card__desc">Use four numbers and arithmetic operators to make 10. A classic brain-training puzzle with hints, levels, and infinite problems.</p>
-            <a href="mathpuzzle10.html" class="card__link">Learn more</a>
+          <div class="app__shots" aria-hidden="true">
+            <img src="images/calc10-1title.jpg" alt="" loading="lazy">
+            <img src="images/calc10-2game.jpg" alt="" loading="lazy">
+            <img src="images/calc10-3result.jpg" alt="" loading="lazy">
           </div>
-        </div>
-      </div>
+          <a class="app__link" href="mathpuzzle10.html" aria-label="Calculation 10: see the game"></a>
+        </article>
 
-    </div>
-  </div>
-</section>
+        <article class="app app--violet">
+          <div class="app__text">
+            <div class="app__row">
+              <img class="app__icon" src="images/calculation-card-game-icon.png" alt="" width="54" height="54">
+              <div>
+                <h3 class="app__name">Calculation Card Game</h3>
+                <span class="app__ver">v1.2.0 · iOS</span>
+              </div>
+            </div>
+            <p class="app__desc">Chain number and operator cards into an expression that hits the target. The more cards you use, the more you score.</p>
+            <span class="app__more">See the game</span>
+          </div>
+          <div class="app__shots" aria-hidden="true">
+            <img src="images/card-1title.jpg" alt="" loading="lazy">
+            <img src="images/card-2game.jpg" alt="" loading="lazy">
+            <img src="images/card-3result.jpg" alt="" loading="lazy">
+          </div>
+          <a class="app__link" href="calculation-card-game.html" aria-label="Calculation Card Game: see the game"></a>
+        </article>
 
-<!-- Demos -->
-<section class="section" id="demos">
-  <div class="container">
-    <h2 class="section__title fade-in">Demo Sites</h2>
-    <p class="section__subtitle fade-in">Design and development showcases built for various industries.</p>
-    <div class="card-grid fade-in">
-
-      <div class="card">
-        <div class="card__icon">&#127912;</div>
-        <h3 class="card__title">T.Ishi Portfolio</h3>
-        <p class="card__desc">Personal portfolio demo site showcasing creative web design and modern layout techniques.</p>
-        <div class="card__tags">
-          <span class="tag--outline tag">Portfolio</span>
-          <span class="tag--outline tag">Design</span>
-        </div>
-        <a href="https://t-ishi-portfolio.vercel.app/" target="_blank" rel="noopener" class="card__link">View demo</a>
-      </div>
-
-      <div class="card">
-        <div class="card__icon">&#127968;</div>
-        <h3 class="card__title">Dep Nha</h3>
-        <p class="card__desc">Korean-Japanese cosmetics EC landing page &mdash; clean layout with product showcases and promotional sections.</p>
-        <div class="card__tags">
-          <span class="tag--outline tag">E-commerce</span>
-          <span class="tag--outline tag">Cosmetics</span>
-        </div>
-        <a href="https://dep-nha-lp.vercel.app/" target="_blank" rel="noopener" class="card__link">View demo</a>
-      </div>
-
-      <div class="card">
-        <div class="card__icon">&#128134;</div>
-        <h3 class="card__title">Thien Duong Spa</h3>
-        <p class="card__desc">Luxury spa booking demo site with elegant design, service menus, and reservation sections.</p>
-        <div class="card__tags">
-          <span class="tag--outline tag">Wellness</span>
-          <span class="tag--outline tag">Vietnamese</span>
-        </div>
-        <a href="https://vietnamese-luxury-spa.vercel.app/" target="_blank" rel="noopener" class="card__link">View demo</a>
-      </div>
-
-      <div class="card">
-        <div class="card__icon">&#128218;</div>
-        <h3 class="card__title">Vietnam Trust Catalog</h3>
-        <p class="card__desc">Product catalog demo for a Vietnamese trade company &mdash; category browsing and product detail pages.</p>
-        <div class="card__tags">
-          <span class="tag--outline tag">E-commerce</span>
-          <span class="tag--outline tag">Catalog</span>
-        </div>
-        <a href="https://vietnam-trust-catalog.vercel.app/" target="_blank" rel="noopener" class="card__link">View demo</a>
-      </div>
-
-      <div class="card">
-        <div class="card__icon">&#127833;</div>
-        <h3 class="card__title">Sakura Izakaya</h3>
-        <p class="card__desc">Japanese restaurant demo site with menu display, reservation section, and atmosphere gallery.</p>
-        <div class="card__tags">
-          <span class="tag--outline tag">Restaurant</span>
-          <span class="tag--outline tag">Japanese</span>
-        </div>
-        <a href="https://japanese-restaurant-pi.vercel.app/ja" target="_blank" rel="noopener" class="card__link">View demo</a>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- Skills -->
-<section class="section" id="skills">
-  <div class="container">
-    <h2 class="section__title fade-in">Skills</h2>
-    <div class="skills-grid fade-in">
-
-      <div class="skills-group">
-        <h3 class="skills-group__title">Languages &amp; Frameworks</h3>
-        <ul class="skills-group__list">
-          <li class="skills-group__item">HTML / CSS / JavaScript</li>
-          <li class="skills-group__item">TypeScript</li>
-          <li class="skills-group__item">Swift / SwiftUI</li>
-          <li class="skills-group__item">Python</li>
-          <li class="skills-group__item">React / Next.js</li>
-          <li class="skills-group__item">Node.js</li>
-          <li class="skills-group__item">Phaser 3</li>
-        </ul>
-      </div>
-
-      <div class="skills-group">
-        <h3 class="skills-group__title">AI &amp; Tools</h3>
-        <ul class="skills-group__list">
-          <li class="skills-group__item">Claude / ChatGPT</li>
-          <li class="skills-group__item">GitHub Copilot</li>
-          <li class="skills-group__item">Cursor / Claude Code</li>
-          <li class="skills-group__item">Vercel / Netlify</li>
-          <li class="skills-group__item">Git / GitHub</li>
-          <li class="skills-group__item">Figma</li>
-        </ul>
-      </div>
-
-      <div class="skills-group">
-        <h3 class="skills-group__title">Domain Expertise</h3>
-        <ul class="skills-group__list">
-          <li class="skills-group__item">Web Application Development</li>
-          <li class="skills-group__item">iOS App Development</li>
-          <li class="skills-group__item">Business System Design</li>
-          <li class="skills-group__item">IoT / Smart Factory</li>
-          <li class="skills-group__item">UI / UX Design</li>
-          <li class="skills-group__item">Technical Writing (EN/JP)</li>
-        </ul>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- Blog -->
-<section class="section section--alt" id="blog">
-  <div class="container">
-    <h2 class="section__title fade-in">Blog &amp; Writing</h2>
-    <p class="section__subtitle fade-in">Technical articles and insights published across multiple platforms.</p>
-    <div class="blog-grid fade-in">
-      <a href="https://qiita.com/plus_ishi_bba" target="_blank" rel="noopener" class="blog-link">Qiita</a>
-      <a href="https://zenn.dev/ogataquin" target="_blank" rel="noopener" class="blog-link">Zenn</a>
-      <a href="https://note.com/novel_fowl3689" target="_blank" rel="noopener" class="blog-link">Note</a>
-      <a href="https://dev.to/popo_suke" target="_blank" rel="noopener" class="blog-link">Dev.to</a>
-      <a href="https://medium.com/@aamujou1" target="_blank" rel="noopener" class="blog-link">Medium</a>
-    </div>
-  </div>
-</section>
-
-<!-- Contact / Footer -->
-<footer class="footer" id="contact">
-  <div class="container">
-    <div class="footer__inner">
-      <div>
-        <h2 style="color:#fff;font-size:1.25rem;font-weight:700;margin-bottom:0.5rem;">Get in Touch</h2>
-        <a href="mailto:support@ishi-tech.com" class="footer__link">support@ishi-tech.com</a>
-      </div>
-      <div class="footer__links">
-        <a href="https://linkedin.com/in/tishi-tech" target="_blank" rel="noopener" class="footer__link">LinkedIn</a>
-        <a href="https://github.com/poposuke18" target="_blank" rel="noopener" class="footer__link">GitHub</a>
-        <a href="https://www.upwork.com/freelancers/tishi" target="_blank" rel="noopener" class="footer__link">Upwork</a>
-        <a href="https://x.com/tishi_tech" target="_blank" rel="noopener" class="footer__link">X</a>
-        <a href="https://literally.gumroad.com" target="_blank" rel="noopener" class="footer__link">Gumroad</a>
       </div>
     </div>
-    <p class="footer__copy">&copy; 2025 Poposuke. All rights reserved.</p>
+  </section>
+
+  <section class="block" id="products">
+    <div class="wrap">
+      <div class="block__head">
+        <p class="mono block__num">02 / Products</p>
+        <h2>Web tools for everyday use</h2>
+        <p>Free, fast, and privacy-focused.</p>
+      </div>
+      <ul class="index block__body">
+        <li><a href="https://pdftools-free.com" target="_blank" rel="noopener">
+          <span class="index__name">PDF Tools</span>
+          <span class="index__desc">Merge, split, compress, and convert PDFs right in the browser. No uploads, no sign-up.</span>
+          <span class="index__meta mono">Free · Privacy-first</span>
+        </a></li>
+        <li><a href="https://imagetools-free.com" target="_blank" rel="noopener">
+          <span class="index__name">Image Tools</span>
+          <span class="index__desc">Resize, compress, convert, and edit images in the browser. Runs entirely client-side.</span>
+          <span class="index__meta mono">Free · Client-side</span>
+        </a></li>
+        <li><a href="https://literally.gumroad.com" target="_blank" rel="noopener">
+          <span class="index__name">Perspective Correction</span>
+          <span class="index__desc">Fixes distorted photos of documents, whiteboards, and more. Available on Gumroad.</span>
+          <span class="index__meta mono">Gumroad · Image processing</span>
+        </a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="demos">
+    <div class="wrap">
+      <div class="block__head">
+        <p class="mono block__num">03 / Demo sites</p>
+        <h2>Design and build showcases</h2>
+        <p>Sites built for a range of industries.</p>
+      </div>
+      <ul class="index block__body">
+        <li><a href="https://t-ishi-portfolio.vercel.app/" target="_blank" rel="noopener">
+          <span class="index__name">T.Ishi Portfolio</span>
+          <span class="index__desc">Personal portfolio demo showcasing creative web design and modern layout techniques.</span>
+          <span class="index__meta mono">Portfolio · Design</span>
+        </a></li>
+        <li><a href="https://dep-nha-lp.vercel.app/" target="_blank" rel="noopener">
+          <span class="index__name">Dep Nha</span>
+          <span class="index__desc">Korean-Japanese cosmetics landing page with product showcases and promotional sections.</span>
+          <span class="index__meta mono">E-commerce · Cosmetics</span>
+        </a></li>
+        <li><a href="https://vietnamese-luxury-spa.vercel.app/" target="_blank" rel="noopener">
+          <span class="index__name">Thien Duong Spa</span>
+          <span class="index__desc">Luxury spa booking demo with service menus and reservation sections.</span>
+          <span class="index__meta mono">Wellness · Vietnamese</span>
+        </a></li>
+        <li><a href="https://vietnam-trust-catalog.vercel.app/" target="_blank" rel="noopener">
+          <span class="index__name">Vietnam Trust Catalog</span>
+          <span class="index__desc">Product catalog for a Vietnamese trade company, with category browsing and product detail pages.</span>
+          <span class="index__meta mono">E-commerce · Catalog</span>
+        </a></li>
+        <li><a href="https://japanese-restaurant-pi.vercel.app/ja" target="_blank" rel="noopener">
+          <span class="index__name">Sakura Izakaya</span>
+          <span class="index__desc">Japanese restaurant demo with menu display, reservation section, and atmosphere gallery.</span>
+          <span class="index__meta mono">Restaurant · Japanese</span>
+        </a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block" id="skills">
+    <div class="wrap">
+      <div class="block__head">
+        <p class="mono block__num">04 / Skills</p>
+        <h2>What I work with</h2>
+      </div>
+      <div class="cols block__body">
+        <div>
+          <h3>Languages &amp; frameworks</h3>
+          <ul>
+            <li>HTML / CSS / JavaScript</li>
+            <li>TypeScript</li>
+            <li>Swift / SwiftUI</li>
+            <li>Python</li>
+            <li>React / Next.js</li>
+            <li>Node.js</li>
+            <li>Phaser 3</li>
+          </ul>
+        </div>
+        <div>
+          <h3>AI &amp; tools</h3>
+          <ul>
+            <li>Claude / ChatGPT</li>
+            <li>GitHub Copilot</li>
+            <li>Cursor / Claude Code</li>
+            <li>Vercel / Netlify</li>
+            <li>Git / GitHub</li>
+            <li>Figma</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Domain expertise</h3>
+          <ul>
+            <li>Web application development</li>
+            <li>iOS app development</li>
+            <li>Business system design</li>
+            <li>IoT / smart factory</li>
+            <li>UI / UX design</li>
+            <li>Technical writing (EN/JP)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="blog">
+    <div class="wrap">
+      <div class="block__head">
+        <p class="mono block__num">05 / Writing</p>
+        <h2>Articles and notes</h2>
+        <p>Technical articles published across several platforms.</p>
+      </div>
+      <div class="links block__body">
+        <a href="https://qiita.com/plus_ishi_bba" target="_blank" rel="noopener">Qiita</a>
+        <a href="https://zenn.dev/ogataquin" target="_blank" rel="noopener">Zenn</a>
+        <a href="https://note.com/novel_fowl3689" target="_blank" rel="noopener">Note</a>
+        <a href="https://dev.to/popo_suke" target="_blank" rel="noopener">Dev.to</a>
+        <a href="https://medium.com/@aamujou1" target="_blank" rel="noopener">Medium</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block contact" id="contact">
+    <div class="wrap">
+      <div class="block__head">
+        <p class="mono block__num">06 / Contact</p>
+        <h2>Get in touch</h2>
+      </div>
+      <div class="block__body">
+        <a class="contact__mail" href="mailto:aamujou1@gmail.com">aamujou1@gmail.com</a>
+        <div class="links">
+          <a href="https://linkedin.com/in/tishi-tech" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/poposuke18" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.upwork.com/freelancers/tishi" target="_blank" rel="noopener">Upwork</a>
+          <a href="https://x.com/tishi_tech" target="_blank" rel="noopener">X</a>
+          <a href="https://literally.gumroad.com" target="_blank" rel="noopener">Gumroad</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="end">
+  <div class="wrap">
+    <span>&copy; 2026 Poposuke</span>
+    <a href="privacy-policy.html">Privacy Policy</a>
   </div>
 </footer>
-
-<script>
-// IntersectionObserver for fade-in
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('fade-in--visible');
-      observer.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.1 });
-
-document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
-
-// Nav scroll shadow
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('nav--scrolled', window.scrollY > 10);
-}, { passive: true });
-
-// Hamburger menu
-const hamburger = document.getElementById('hamburger');
-const mobileMenu = document.getElementById('mobileMenu');
-
-hamburger.addEventListener('click', () => {
-  hamburger.classList.toggle('nav__hamburger--open');
-  mobileMenu.classList.toggle('nav__mobile--open');
-  document.body.style.overflow = mobileMenu.classList.contains('nav__mobile--open') ? 'hidden' : '';
-});
-
-// Close mobile menu on link click
-mobileMenu.querySelectorAll('.nav__link').forEach(link => {
-  link.addEventListener('click', () => {
-    hamburger.classList.remove('nav__hamburger--open');
-    mobileMenu.classList.remove('nav__mobile--open');
-    document.body.style.overflow = '';
-  });
-});
-</script>
 
 </body>
 </html>
