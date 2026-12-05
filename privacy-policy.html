@@ -38,7 +38,7 @@
     <div class="content-card">
       <h2>2. Information We Collect</h2>
       <p><strong>2.1 What we collect ourselves</strong></p>
-      <p>We do not collect, receive, or store personal information from our apps or web tools. We do not ask for your name, email address, phone number, or location, and we do not operate servers that receive data from the games.</p>
+      <p>We do not collect, receive, or store personal information from our apps or web tools. We do not ask for your name, email address, phone number, or location, and we do not operate servers that store data from the games.</p>
       <p><strong>2.2 Data kept on your device</strong></p>
       <p>The following data is stored only on your device (or processed in your browser):</p>
       <ul>
@@ -52,7 +52,7 @@
       <ul>
         <li><strong>Advertising &mdash; Calculation 10 only.</strong> Calculation 10 shows banner ads through Google AdMob. To deliver and measure ads, the Google Mobile Ads SDK may collect device information (such as device model and operating system version), your IP address (which can indicate your general location), and information about how you interact with ads. Calculation 10 does not ask for permission to track you across other companies' apps and websites. See <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from apps that use its services</a> and the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</li>
         <li><strong>Game Center &mdash; both games, optional.</strong> If you are signed in to Game Center on your device, your final score is sent to Apple's Game Center at the end of each game so it can appear on the world ranking next to your Game Center nickname. This is handled by Apple under the <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple Privacy Policy</a>. If you are not signed in to Game Center, no score is sent.</li>
-        <li><strong>Online play &mdash; Squad War only, optional.</strong> When you play an online match, the two devices connect directly to each other (peer-to-peer, using WebRTC). To set up the connection, the app uses the free public PeerJS service: its signaling server (0.peerjs.com) receives the room code and your IP address, and if a direct connection is not possible, the game data is relayed through PeerJS relay (TURN) servers. A Google STUN server (stun.l.google.com) is used to find a network route and also sees your IP address. Your opponent's device also receives your IP address as part of the connection. Only game moves are sent; no name, account, or contact information is sent. If you do not play online, none of this happens.</li>
+        <li><strong>Online play &mdash; Squad War only, optional.</strong> When you play an online match, the two devices connect directly to each other (peer-to-peer, using WebRTC). To set up the connection, the app contacts the public PeerJS signaling server (0.peerjs.com), which receives the room code and your IP address, and our own endpoint (squad-war.vercel.app, hosted by Vercel), which only hands out temporary connection settings. STUN servers operated by Google and Cloudflare are used to find a network route and also see your IP address. If a direct connection is not possible, the game data is relayed through Cloudflare relay (TURN) servers; it is not stored. Your opponent's device also receives your IP address as part of the connection. Only game moves are sent; no name, account, or contact information is sent. If you do not play online, none of this happens.</li>
       </ul>
       <p>Calculation Card Game does not show ads.</p>
     </div>
@@ -74,7 +74,7 @@
       <ul>
         <li>Google AdMob (advertising) &mdash; Calculation 10</li>
         <li>Apple Game Center (world ranking) &mdash; Calculation 10 and Calculation Card Game</li>
-        <li>PeerJS public signaling and relay servers, and a Google STUN server (online play) &mdash; Squad War</li>
+        <li>PeerJS public signaling server, Vercel (connection settings), and Google and Cloudflare STUN/TURN servers (online play) &mdash; Squad War</li>
       </ul>
       <p>The games do not include analytics tools or social media integrations.</p>
     </div>
